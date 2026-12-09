@@ -994,9 +994,9 @@ footer .metaline span+span::before{content:"·";margin-right:var(--sp-2)}
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
       <div class="form-head">
-        <div class="eyebrow">Lista de espera</div>
-        <h2 id="form-titulo">Garanta o seu nome na lista</h2>
-        <p>Deixe seus dados e eu aviso você em primeira mão quando as inscrições abrirem. Leva menos de um minuto.</p>
+        <div class="eyebrow">Inscrições abertas</div>
+        <h2 id="form-titulo">Ficha de inscrição</h2>
+        <p>Preencha seus dados e envie. Depois do envio, entro em contato pelo WhatsApp para confirmar a sua vaga e combinar a forma de pagamento. Leva menos de um minuto.</p>
       </div>
 
       <form id="form" novalidate>
@@ -1081,17 +1081,17 @@ footer .metaline span+span::before{content:"·";margin-right:var(--sp-2)}
             <input type="checkbox" id="consentimento" name="consentimento" value="sim" required>
             <span>Autorizo Marcelo Pinese Furlan a usar meu e-mail e meu celular, inclusive por WhatsApp, para receber informações sobre cursos, novas turmas e conteúdos educativos. Sei que posso cancelar essa autorização a qualquer momento, pelo e-mail marcelofurlan@yahoo.com.br ou respondendo a qualquer mensagem. <a href="#privacidade" data-open-privacy>Como uso seus dados</a></span>
           </label>
-          <span class="err">Para entrar na lista, é preciso marcar a autorização.</span>
+          <span class="err">Para enviar a inscrição, é preciso marcar a autorização.</span>
         </div>
 
         <div class="submit-row">
-          <button class="btn btn-primary btn-lg" type="submit" id="enviar">Quero entrar na lista de espera</button>
+          <button class="btn btn-primary btn-lg" type="submit" id="enviar">Enviar</button>
           <div id="status" role="alert"></div>
         </div>
       </form>
 
       <div class="success-panel" role="status" aria-live="polite">
-        <div class="callout success"><div><strong>Pronto, seu nome está na lista de espera.</strong>Assim que as inscrições abrirem, eu aviso você por WhatsApp ou e-mail.</div></div>
+        <div class="callout success"><div><strong>Pronto, recebi a sua ficha de inscrição.</strong>Em breve entro em contato pelo WhatsApp para confirmar a sua vaga e combinar o pagamento.</div></div>
         <p class="hint">Quer falar comigo antes? Chame no <a href="https://wa.me/5519981688086?text=Ol%C3%A1%2C%20Prof.%20Marcelo!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20curso%20de%20Libera%C3%A7%C3%A3o%20Miofascial." target="_blank" rel="noopener">WhatsApp (19) 98168-8086</a> ou acompanhe os conteúdos no Instagram <a href="https://instagram.com/marcelofurlanfisio" target="_blank" rel="noopener">@marcelofurlanfisio</a>.</p>
       </div>
     </div>
@@ -1345,7 +1345,7 @@ if (AO_VIVO) GRUPOS_DE_FOTOS.forEach(g => { if (!g.every(k => FOTOS[k] && FOTOS[
 
     const data = new URLSearchParams();
     ['nome','email','celular','perfil','cidade','uf','como_conheceu','sugestoes'].forEach(k => data.append(k, form.elements[k].value.trim()));
-    data.append('interesses', CURSO_DA_PAGINA + ' (lista de espera)');
+    data.append('interesses', CURSO_DA_PAGINA + ' (inscrição)');
     form.querySelectorAll('input[name="interesses"]:checked').forEach(i => data.append('interesses', i.value));
     data.append('consentimento', 'sim');
     data.append('versao_termo', VERSAO_TERMO);
